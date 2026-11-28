@@ -1,0 +1,161 @@
+﻿temporada,posicao,equipe,pontos,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,saldo_gols,url_fonte
+2018,1,Palmeiras,80,38,23,11,4,64,26,+38,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,2,Flamengo,72,38,21,9,8,59,29,+30,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,3,Internacional,69,38,19,12,7,51,29,+22,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,4,Grêmio,66,38,18,12,8,48,27,+21,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,5,São Paulo,63,38,16,15,7,46,34,+12,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,6,Atlético Mineiro,59,38,17,8,13,56,43,+13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,7,Atlético Paranaense,57,38,16,9,13,54,37,+17,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,8,Cruzeiro,53,38,14,11,13,34,34,0,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,9,Botafogo,51,38,13,12,13,38,46,− 8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,10,Santos,50,38,13,11,14,46,40,+6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,11,Bahia,48,38,12,12,14,39,41,− 2,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,12,Fluminense,45,38,12,9,17,32,46,− 14,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,13,Corinthians,44,38,11,11,16,34,35,− 1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,14,Chapecoense,44,38,11,11,16,34,50,− 16,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,15,Ceará,44,38,10,14,14,32,38,− 6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,16,Vasco da Gama,43,38,10,13,15,41,48,− 7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,17,América Mineiro,40,38,10,10,18,30,47,− 17,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,18,Sport,39 [ b ],38,11,9,18,35,57,− 22,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,19,Vitória,37,38,9,10,19,36,63,− 27,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2018,20,Paraná,23,38,4,11,23,18,57,− 39,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2018_-_Série_A
+2019,1,Flamengo,90,38,28,6,4,86,37,+49,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,2,Santos,74,38,22,8,8,60,33,+27,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,3,Palmeiras,74,38,21,11,6,61,32,+29,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,4,Grêmio,65,38,19,8,11,64,39,+25,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,5,Athletico Paranaense,64,38,18,10,10,51,32,+19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,6,São Paulo,63,38,17,12,9,39,30,+9,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,7,Internacional,57,38,16,9,13,44,39,+5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,8,Corinthians,56,38,14,14,10,42,34,+8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,9,Fortaleza,53,38,15,8,15,50,49,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,10,Goiás,52,38,15,7,16,46,64,− 18,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,11,Bahia,49,38,12,13,13,44,43,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,12,Vasco da Gama,49,38,12,13,13,39,45,− 6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,13,Atlético Mineiro,48,38,13,9,16,45,49,− 4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,14,Fluminense,46,38,12,10,16,38,46,− 8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,15,Botafogo,43,38,13,4,21,31,45,− 14,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,16,Ceará,39,38,10,9,19,36,41,− 5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,17,Cruzeiro,36,38,7,15,16,27,46,− 19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,18,CSA,32,38,8,8,22,24,58,− 34,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,19,Chapecoense,32,38,7,11,20,31,52,− 21,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2019,20,Avaí,20,38,3,11,24,18,62,− 44,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2019_-_Série_A
+2020,1,Flamengo,71,38,21,8,9,68,48,+20,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,2,Internacional,70,38,20,10,8,61,35,+26,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,3,Atlético Mineiro,68,38,20,8,10,64,45,+19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,4,São Paulo,66,38,18,12,8,59,41,+18,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,5,Fluminense,64,38,18,10,10,55,42,+13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,6,Grêmio,59,38,14,17,7,53,40,+13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,7,Palmeiras,58,38,15,13,10,51,37,+14,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,8,Santos,54,38,14,12,12,52,51,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,9,Athletico Paranaense,53,38,15,8,15,38,36,+2,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,10,Red Bull Bragantino,53,38,13,14,11,50,40,+10,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,11,Ceará,52,38,14,10,14,54,51,+3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,12,Corinthians,51,38,13,12,13,45,45,0,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,13,Atlético Goianiense,50,38,12,14,12,40,45,− 5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,14,Bahia,44,38,12,8,18,48,59,− 11,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,15,Sport,42,38,12,6,20,31,50,− 19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,16,Fortaleza,41,38,10,11,17,34,44,− 10,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,17,Vasco da Gama,41,38,10,11,17,37,56,− 19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,18,Goiás,37,38,9,10,19,41,63,− 22,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,19,Coritiba,31,38,7,10,21,31,54,− 23,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2020,20,Botafogo,27,38,5,12,21,32,62,− 30,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2020_-_Série_A
+2021,1,Atlético Mineiro,84,38,26,6,6,67,34,+33,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,2,Flamengo,71,38,21,8,9,69,36,+33,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,3,Palmeiras,66,38,20,6,12,58,43,+15,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,4,Fortaleza,58,38,17,7,14,44,45,− 1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,5,Corinthians,57,38,15,12,11,40,36,+4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,6,Red Bull Bragantino,56,38,14,14,10,55,46,+9,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,7,Fluminense,54,38,15,9,14,38,38,0,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,8,América Mineiro,53,38,13,14,11,41,37,+4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,9,Atlético Goianiense,53,38,13,14,11,33,36,− 3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,10,Santos,50,38,12,14,12,35,40,− 5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,11,Ceará,50,38,11,17,10,39,38,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,12,Internacional,48,38,12,12,14,44,42,+2,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,13,São Paulo,48,38,11,15,12,31,39,− 8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,14,Athletico Paranaense,47,38,13,8,17,41,45,− 4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,15,Cuiabá,47,38,10,17,11,34,37,− 3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,16,Juventude,46,38,11,13,14,36,44,− 8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,17,Grêmio,43,38,12,7,19,44,51,− 7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,18,Bahia,43,38,11,10,17,42,51,− 9,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,19,Sport,38,38,9,11,18,24,37,− 13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2021,20,Chapecoense,15,38,1,12,25,27,67,− 40,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2021_-_Série_A
+2022,1,Palmeiras,81,38,23,12,3,66,27,+39,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,2,Internacional,73,38,20,13,5,58,31,+27,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,3,Fluminense,70,38,21,7,10,63,41,+22,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,4,Corinthians,65,38,18,11,9,44,36,+8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,5,Flamengo,62,38,18,8,12,60,39,+21,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,6,Athletico Paranaense,58,38,16,10,12,48,48,0,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,7,Atlético Mineiro,58,38,15,13,10,45,37,+8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,8,Fortaleza,55,38,15,10,13,46,39,+7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,9,São Paulo,54,38,13,15,10,55,42,+13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,10,América Mineiro,53,38,15,8,15,40,40,0,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,11,Botafogo,53,38,15,8,15,41,43,− 2,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,12,Santos,47,38,12,11,15,44,41,+3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,13,Goiás,46,38,11,13,14,40,53,− 13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,14,Red Bull Bragantino,44,38,11,11,16,49,59,− 10,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,15,Coritiba,42,38,12,6,20,39,60,− 21,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,16,Cuiabá,41,38,10,11,17,31,42,− 11,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,17,Ceará,37,38,7,16,15,34,41,− 7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,18,Atlético Goianiense,36,38,8,12,18,39,57,− 18,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,19,Avaí,35,38,9,8,21,34,60,− 26,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2022,20,Juventude,22,38,3,13,22,29,69,− 40,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2022_-_Série_A
+2023,1,Palmeiras,70,38,20,10,8,64,33,+31,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,2,Grêmio,68,38,21,5,12,63,56,+7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,3,Atlético Mineiro,66,38,19,9,10,52,32,+20,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,4,Flamengo,66,38,19,9,10,56,42,+14,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,5,Botafogo,64,38,18,10,10,58,37,+21,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,6,Red Bull Bragantino,62,38,17,11,10,49,35,+14,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,7,Fluminense,56,38,16,8,14,51,47,+4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,8,Athletico Paranaense,56,38,14,14,10,51,43,+8,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,9,Internacional,55,38,15,10,13,46,45,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,10,Fortaleza,54,38,15,9,14,45,44,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,11,São Paulo,53,38,14,11,13,40,38,+2,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,12,Cuiabá,51,38,14,9,15,40,39,+1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,13,Corinthians,50,38,12,14,12,47,48,− 1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,14,Cruzeiro,47,38,11,14,13,35,32,+3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,15,Vasco da Gama,45,38,12,9,17,41,51,− 10,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,16,Bahia,44,38,12,8,18,50,53,− 3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,17,Santos,43,38,11,10,17,39,64,− 25,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,18,Goiás,38,38,9,11,18,36,53,− 17,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,19,Coritiba,30,38,8,6,24,41,73,− 32,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2023,20,América Mineiro,24,38,5,9,24,42,81,− 39,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2023_-_Série_A
+2024,1,Botafogo,79,38,23,10,5,59,29,+30,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,2,Palmeiras,73,38,22,7,9,60,33,+27,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,3,Flamengo,70,38,20,10,8,61,42,+19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,4,Fortaleza,68,38,19,11,8,53,39,+14,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,5,Internacional,65,38,18,11,9,53,36,+17,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,6,São Paulo,59,38,17,8,13,53,43,+10,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,7,Corinthians,56,38,15,11,12,54,45,+9,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,8,Bahia,53,38,15,8,15,49,49,0,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,9,Cruzeiro,52,38,14,10,14,43,41,+2,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,10,Vasco da Gama,50,38,14,8,16,43,56,− 13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,11,Vitória,47,38,13,8,17,45,52,− 7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,12,Atlético Mineiro,47,38,11,14,13,47,54,− 7,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,13,Fluminense,46,38,12,10,16,33,39,− 6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,14,Grêmio,45,38,12,9,17,44,50,− 6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,15,Juventude,45,38,11,12,15,47,59,− 12,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,16,Red Bull Bragantino,44,38,10,14,14,44,48,− 4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,17,Athletico Paranaense,42,38,11,9,18,40,46,− 6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,18,Criciúma,38,38,9,11,18,42,61,− 19,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,19,Atlético Goianiense,30,38,7,9,22,29,58,− 29,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2024,20,Cuiabá,30,38,6,12,20,29,49,− 20,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2024_-_Série_A
+2025,1,Flamengo,79,38,23,10,5,78,27,+51,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,2,Palmeiras,76,38,23,7,8,66,33,+33,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,3,Cruzeiro,70,38,19,13,6,55,31,+24,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,4,Mirassol,67,38,18,13,7,63,39,+24,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,5,Fluminense,64,38,19,7,12,50,39,+11,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,6,Botafogo,63,38,17,12,9,58,38,+20,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,7,Bahia,60,38,17,9,12,50,46,+4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,8,São Paulo,51,38,14,9,15,43,47,− 4,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,9,Grêmio,49,38,13,10,15,47,50,− 3,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,10,Red Bull Bragantino,48,38,14,6,18,45,57,− 12,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,11,Atlético Mineiro,48,38,12,12,14,43,44,− 1,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,12,Santos,47,38,12,11,15,45,50,− 5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,13,Corinthians,47,38,12,11,15,42,47,− 5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,14,Vasco da Gama,45,38,13,6,19,55,60,− 5,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,15,Vitória,45,38,11,12,15,35,52,− 17,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,16,Internacional,44,38,11,11,16,44,57,− 13,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,17,Ceará,43,38,11,10,17,34,40,− 6,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,18,Fortaleza,43,38,11,10,17,43,58,− 15,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,19,Juventude,35,38,9,8,21,35,69,− 34,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A
+2025,20,Sport,17,38,2,11,25,28,75,− 47,https://pt.wikipedia.org/wiki/Campeonato_Brasileiro_de_Futebol_de_2025_-_S%C3%A9rie_A

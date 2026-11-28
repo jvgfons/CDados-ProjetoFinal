@@ -1,0 +1,82 @@
+{
+  "linhas_brutas": 160,
+  "linhas_tratadas": 160,
+  "duplicatas_removidas": 0,
+  "faltantes_brutos": {},
+  "temporadas": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "divergencia_gols_liga": {},
+  "correcoes_aplicadas": [
+    {
+      "temporada": 2024,
+      "equipe": "Juventude",
+      "coluna": "gols_pro",
+      "valor_original": 47,
+      "valor_corrigido": 48,
+      "fonte": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024?documento=Documentos+Gerais",
+      "justificativa": "Valor da tabela oficial da CBF"
+    },
+    {
+      "temporada": 2024,
+      "equipe": "Juventude",
+      "coluna": "saldo_gols",
+      "valor_original": -12,
+      "valor_corrigido": -11,
+      "fonte": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024?documento=Documentos+Gerais",
+      "justificativa": "Valor da tabela oficial da CBF"
+    }
+  ],
+  "ajustes_pontos": [
+    {
+      "temporada": 2018,
+      "equipe": "Sport",
+      "ajuste_pontos": -3
+    }
+  ],
+  "atributos_modelo": [
+    "gols_pro_por_jogo",
+    "gols_contra_por_jogo",
+    "taxa_vitorias"
+  ],
+  "padronizacao": "StandardScaler",
+  "criterio_k": "maior silhouette entre k=2 e k=6",
+  "testes_k": [
+    {
+      "k": 2,
+      "silhouette": 0.4088,
+      "inercia": 247.6165
+    },
+    {
+      "k": 3,
+      "silhouette": 0.3838,
+      "inercia": 163.8672
+    },
+    {
+      "k": 4,
+      "silhouette": 0.3444,
+      "inercia": 130.6123
+    },
+    {
+      "k": 5,
+      "silhouette": 0.3137,
+      "inercia": 108.0769
+    },
+    {
+      "k": 6,
+      "silhouette": 0.3042,
+      "inercia": 94.6376
+    }
+  ],
+  "k_escolhido": 2,
+  "silhouette": 0.4088,
+  "davies_bouldin": 0.8654,
+  "inercia": 247.6165
+}
