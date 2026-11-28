@@ -4,6 +4,12 @@ Este é o trabalho final da disciplina de Ciência de Dados. Queríamos descobri
 
 Analisamos as classificações finais de 2018 a 2025. Cada linha dos dados representa um clube em um ano. Por isso, um mesmo clube pode aparecer mais de uma vez.
 
+## Participantes
+
+- Douglas Sassaron Patroni
+- João Vitor Gomes da Hora Fontes
+- Jorge Henrique da Silva
+
 ## O que encontramos
 
 Reunimos **160 campanhas**: 20 clubes em cada uma das 8 temporadas. Não encontramos linhas repetidas nem dados faltando. O K-Means separou as campanhas em **dois grupos**.
